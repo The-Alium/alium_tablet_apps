@@ -12,7 +12,7 @@
         "uk": "Програвач музики з «Документів»: mp3, ogg, opus, wav, flac.",
         "be": "Прайгравальнік музыкі з «Дакументаў»: mp3, ogg, opus, wav, flac."
     },
-    "version": "1.0.0",
+    "version": "1.0.1",
     "default_locale": "en",
     "icon": "icon.svg",
     "permissions": [

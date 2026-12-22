@@ -3,7 +3,7 @@
  "library": "Музыка",
  "tracks": "треков: {1}",
  "rescan": "Обновить",
- "empty": "В «Документах» нет музыки. Скачайте mp3 или ogg браузером (файл ляжет в «Документы/downloads») или положите файлы в garrysmod/data/alium_tablet/files.",
+ "empty": "В «Документах» нет музыки. Скачай mp3 или ogg браузером (файл ляжет в «Документы/downloads») или положи файлы в garrysmod/data/alium_tablet/files.",
  "nothing": "Ничего не играет",
  "play": "Играть / пауза",
  "prev": "Предыдущий",

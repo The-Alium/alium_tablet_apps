@@ -67,6 +67,8 @@ def entry(folder):
         "size": total,
         "files": files,
     }
+    if manifest.get("needs"):
+        out["needs"] = manifest["needs"]
     if manifest.get("opens"):
         out["opens"] = manifest["opens"]
     if entry_points.get("sv"):

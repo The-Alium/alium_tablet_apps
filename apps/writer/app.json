@@ -12,7 +12,7 @@
         "uk": "Нотатки у форматі Markdown з переглядом поруч.",
         "be": "Нататкі ў фармаце Markdown з праглядам побач."
     },
-    "version": "1.0.0",
+    "version": "1.0.1",
     "default_locale": "en",
     "icon": "icon.svg",
     "permissions": [

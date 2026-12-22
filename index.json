@@ -488,7 +488,7 @@
     "uk": "Музика",
     "be": "Музыка"
    },
-   "version": "1.0.0",
+   "version": "1.0.1",
    "description": {
     "ru": "Плеер музыки из «Документов»: mp3, ogg, opus, wav, flac.",
     "en": "A player for music in Documents: mp3, ogg, opus, wav, flac.",
@@ -504,7 +504,7 @@
     "storage"
    ],
    "server": false,
-   "size": 22816,
+   "size": 22792,
    "files": {
     "app.js": {
      "size": 11775,
@@ -512,7 +512,7 @@
     },
     "app.json": {
      "size": 932,
-     "sha256": "8cc8292c4bd9a0aeb95c2d3accdc4c3dda8858b3988dd65d56fa02f20de5fe1e"
+     "sha256": "207a80631d69825379b99c28983e5e8d1442cfbe93b0f9fb4eec4635df87b835"
     },
     "icon.svg": {
      "size": 364,
@@ -527,20 +527,20 @@
      "sha256": "eb6e7d0daee4e80c401bb4f96ea4f20134b27c74a7f736a21ff0480359311c21"
     },
     "locales/be.json": {
-     "size": 1026,
-     "sha256": "b52f37057a2fa32b52e7c3264de91af4ddd66249e200ff3e3dc287434542d354"
+     "size": 1018,
+     "sha256": "d5a921cd76bb4fbd99438495b68e1554730ab2d4c958b139bf3dd01f97742d7c"
     },
     "locales/en.json": {
      "size": 661,
      "sha256": "c46a8acb627cf68400a5f1f8c577ff1a8aa62a7fe479224c9f2aaae9a1d80984"
     },
     "locales/ru.json": {
-     "size": 1030,
-     "sha256": "e2e182f89ed2f24be84658a6f018d437f7800b07882b96c715d5a6c766266cbe"
+     "size": 1022,
+     "sha256": "e6e82dc74f586b7878723d26e017f24574f4e3c2de22b7e171482230d608d2d4"
     },
     "locales/uk.json": {
-     "size": 1032,
-     "sha256": "894956234293b6350f3d3d7cd57df449bf925436691e8701715597c41c4958e1"
+     "size": 1024,
+     "sha256": "d3e21459f7a4be9090fcdd6d8bc26b509196b926728aa82665aaf13928fd961e"
     }
    },
    "opens": [
@@ -911,7 +911,7 @@
     "uk": "Перекладач",
     "be": "Перакладчык"
    },
-   "version": "1.0.0",
+   "version": "1.0.1",
    "description": {
     "ru": "Перевод текста через DeepL.",
     "en": "Text translation by DeepL.",
@@ -927,15 +927,15 @@
     "chat.send"
    ],
    "server": false,
-   "size": 13227,
+   "size": 13253,
    "files": {
     "app.js": {
      "size": 6504,
      "sha256": "b7cb8979ad525fdb746aca7f3213f84be345305aa5627f4bef27ceb53e6b41b6"
     },
     "app.json": {
-     "size": 684,
-     "sha256": "73d8b9d166c9c8194039336debffaf13b48892a41d57050e6f492491f2fecd0d"
+     "size": 710,
+     "sha256": "8dbd95cca7c1f23257a1241510359502a68eaadd57e300cd65e1f77e24ad59fb"
     },
     "icon.svg": {
      "size": 636,
@@ -965,7 +965,8 @@
      "size": 605,
      "sha256": "23166ff7596d03f2ad071c108fa2676e6d656451b8f0f7c7797b3f3b889b3a3a"
     }
-   }
+   },
+   "needs": "translate"
   },
   {
    "id": "writer",
@@ -975,7 +976,7 @@
     "uk": "Нотатки",
     "be": "Нататкі"
    },
-   "version": "1.0.0",
+   "version": "1.0.1",
    "description": {
     "ru": "Заметки в формате Markdown с просмотром рядом.",
     "en": "Markdown notes with a live preview.",
@@ -992,7 +993,7 @@
     "links"
    ],
    "server": false,
-   "size": 31064,
+   "size": 31040,
    "files": {
     "app.js": {
      "size": 13282,
@@ -1000,7 +1001,7 @@
     },
     "app.json": {
      "size": 822,
-     "sha256": "ce581aacc005c5bd8c7d243824f7a3f0e38bea9b869d14dd0a72bd63b0dc43c9"
+     "sha256": "580da92229e77effb77b860ead7e94a9953b7e6b0871ff4bae064c1299d83505"
     },
     "icon.svg": {
      "size": 589,
@@ -1019,20 +1020,20 @@
      "sha256": "25a6dc63f846522282a3b805a5315563f8d170a6cdc8334a08bb7565b3a33c75"
     },
     "locales/be.json": {
-     "size": 1104,
-     "sha256": "9d6d5c3980d103d9c1b14c2a11d95cc22045d61da5ea0d8100522624e636baa2"
+     "size": 1096,
+     "sha256": "3c2b222322131a3ff4ab0952ece8010b070ee736d34eb1155541bf20838d8dc1"
     },
     "locales/en.json": {
      "size": 748,
      "sha256": "c03c8a7b6b20586c6300af6112ac3babcc3ebfb2c130a6bfe30bc9576e05dc83"
     },
     "locales/ru.json": {
-     "size": 1108,
-     "sha256": "3d3bd2ca703bc295ca510e3b6f2e6fe3d3aca4429ac257927edbb461fd97489f"
+     "size": 1100,
+     "sha256": "c58426e7d971d4924a66bb48e4a0bbfbed2003f8c6ba6e30f556323559c11ca0"
     },
     "locales/uk.json": {
-     "size": 1122,
-     "sha256": "91d97ca9c7f0f9b641c7237e41ad9ab3d78d39fbdcb1e4bb81cceeeb8188b72d"
+     "size": 1114,
+     "sha256": "5c7cfecb2425155c377c7f15ca8491e59294b4e66f165bc1d7a99abd634d0d31"
     }
    },
    "opens": [

@@ -12,7 +12,7 @@
         "uk": "Переклад тексту через DeepL.",
         "be": "Пераклад тэксту праз DeepL."
     },
-    "version": "1.0.0",
+    "version": "1.0.1",
     "default_locale": "en",
     "icon": "icon.svg",
     "permissions": [
@@ -23,5 +23,6 @@
     "entry": {
         "html": "index.html"
     },
+    "needs": "translate",
     "order": 14
 }

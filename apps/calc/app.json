@@ -1,0 +1,25 @@
+{
+    "id": "calc",
+    "name": {
+        "ru": "Калькулятор",
+        "en": "Calculator",
+        "uk": "Калькулятор",
+        "be": "Калькулятар"
+    },
+    "description": {
+        "ru": "Выражения, история и перевод величин, в том числе юнитов Source.",
+        "en": "Expressions, history and unit conversion, Source units too.",
+        "uk": "Вирази, історія та переведення величин, зокрема юнітів Source.",
+        "be": "Выразы, гісторыя і перавод велічынь, у тым ліку юнітаў Source."
+    },
+    "version": "1.0.0",
+    "default_locale": "en",
+    "icon": "icon.svg",
+    "permissions": [
+        "storage"
+    ],
+    "entry": {
+        "html": "index.html"
+    },
+    "order": 14
+}

@@ -1,0 +1,31 @@
+{
+    "id": "snake",
+    "name": {
+        "ru": "Змейка",
+        "en": "Snake",
+        "uk": "Змійка",
+        "be": "Змейка"
+    },
+    "description": {
+        "ru": "Ешь и не врезайся",
+        "en": "Eat and do not crash",
+        "uk": "Їж і не врізайся",
+        "be": "Еш і не ўразайся"
+    },
+    "version": "1.0.0",
+    "default_locale": "en",
+    "icon": "icon.svg",
+    "stats": "arcade",
+    "permissions": [
+        "notify",
+        "net",
+        "storage",
+        "players"
+    ],
+    "entry": {
+        "html": "index.html",
+        "sv": "sv.lua"
+    },
+    "order": 21,
+    "server_optional": true
+}

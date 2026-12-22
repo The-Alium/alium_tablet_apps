@@ -1,0 +1,32 @@
+{
+    "id": "writer",
+    "name": {
+        "ru": "Заметки",
+        "en": "Notes",
+        "uk": "Нотатки",
+        "be": "Нататкі"
+    },
+    "description": {
+        "ru": "Заметки в формате Markdown с просмотром рядом.",
+        "en": "Markdown notes with a live preview.",
+        "uk": "Нотатки у форматі Markdown з переглядом поруч.",
+        "be": "Нататкі ў фармаце Markdown з праглядам побач."
+    },
+    "version": "1.0.0",
+    "default_locale": "en",
+    "icon": "icon.svg",
+    "permissions": [
+        "notify",
+        "files",
+        "storage",
+        "links"
+    ],
+    "opens": [
+        "md",
+        "markdown"
+    ],
+    "entry": {
+        "html": "index.html"
+    },
+    "order": 11
+}

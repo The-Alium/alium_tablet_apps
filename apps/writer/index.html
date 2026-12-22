@@ -1,0 +1,25 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css"></head>
+<body>
+<aside>
+    <button id="new" class="accent" data-i18n="new"></button>
+    <div id="list" class="scroll"></div>
+</aside>
+<main>
+    <header>
+        <input id="title" maxlength="80" autocomplete="off" spellcheck="false" data-i18n-placeholder="untitled">
+        <span id="state" class="dim"></span>
+        <div id="modes"><button data-mode="edit" data-i18n="m_edit"></button><button data-mode="both" data-i18n="m_both"></button><button data-mode="read" data-i18n="m_read"></button></div>
+    </header>
+    <div id="tools"></div>
+    <div id="work">
+        <textarea id="text" class="scroll" spellcheck="false" data-i18n-placeholder="start"></textarea>
+        <article id="view" class="scroll"></article>
+        <div id="none"><div data-i18n="none"></div></div>
+    </div>
+</main>
+<div id="menu" class="hidden"></div>
+<div id="ask" class="hidden"><div class="card"><b id="ask-q"></b><div class="row"><button id="ask-no" data-i18n="cancel"></button><button id="ask-yes" class="danger" data-i18n="delete"></button></div></div></div>
+<script src="markdown.js"></script>
+<script src="app.js"></script>
+</body></html>

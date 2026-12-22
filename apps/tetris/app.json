@@ -1,0 +1,31 @@
+{
+    "id": "tetris",
+    "name": {
+        "ru": "Тетрис",
+        "en": "Tetris",
+        "uk": "Тетріс",
+        "be": "Тэтрыс"
+    },
+    "description": {
+        "ru": "Собирай полные линии",
+        "en": "Fill whole lines",
+        "uk": "Збирай повні лінії",
+        "be": "Збірай поўныя лініі"
+    },
+    "version": "1.0.0",
+    "default_locale": "en",
+    "icon": "icon.svg",
+    "stats": "arcade",
+    "permissions": [
+        "notify",
+        "net",
+        "storage",
+        "players"
+    ],
+    "entry": {
+        "html": "index.html",
+        "sv": "sv.lua"
+    },
+    "order": 20,
+    "server_optional": true
+}

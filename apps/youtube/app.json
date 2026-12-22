@@ -1,0 +1,32 @@
+{
+    "id": "youtube",
+    "name": {
+        "ru": "YouTube",
+        "en": "YouTube",
+        "uk": "YouTube",
+        "be": "YouTube"
+    },
+    "description": {
+        "ru": "Мобильная версия YouTube без панели браузера.",
+        "en": "The mobile YouTube site without a browser bar.",
+        "uk": "Мобільна версія YouTube без панелі браузера.",
+        "be": "Мабільная версія YouTube без панэлі браўзера."
+    },
+    "version": "1.0.0",
+    "default_locale": "en",
+    "icon": "icon.svg",
+    "permissions": [],
+    "web": {
+        "url": "https://m.youtube.com/?app=m&persist_app=1",
+        "domains": [
+            "youtube.com",
+            "youtu.be",
+            "google.com",
+            "googlevideo.com",
+            "ytimg.com",
+            "gstatic.com",
+            "youtube-nocookie.com"
+        ]
+    },
+    "order": 7
+}

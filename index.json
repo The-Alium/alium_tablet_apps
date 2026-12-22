@@ -3,6 +3,557 @@
  "name": "Alium",
  "apps": [
   {
+   "id": "browser",
+   "name": {
+    "ru": "Браузер",
+    "en": "Browser",
+    "uk": "Браузер",
+    "be": "Браўзер"
+   },
+   "version": "1.0.0",
+   "description": {
+    "ru": "Обычный браузер: адресная строка, назад, вперёд, обновить.",
+    "en": "A plain browser: address bar, back, forward, reload.",
+    "uk": "Звичайний браузер: адресний рядок, назад, вперед, оновити.",
+    "be": "Звычайны браўзер: адрасны радок, назад, наперад, абнавіць."
+   },
+   "icon": {
+    "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5NiA5NiI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjNGZiMmZmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMWY2M2Q4Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9Ijk2IiBoZWlnaHQ9Ijk2IiByeD0iMjQiIGZpbGw9InVybCgjZykiLz48Y2lyY2xlIGN4PSI0OCIgY3k9IjQ4IiByPSIyNyIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik00OCAyMWMtOCA3LTEyIDE2LTEyIDI3czQgMjAgMTIgMjdjOC03IDEyLTE2IDEyLTI3cy00LTIwLTEyLTI3eiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMmY3ZmU4IiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBkPSJNMjIgNDBoNTJNMjIgNTZoNTIiIHN0cm9rZT0iIzJmN2ZlOCIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGNpcmNsZSBjeD0iNDgiIGN5PSI0OCIgcj0iMjciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzJmN2ZlOCIgc3Ryb2tlLXdpZHRoPSI0Ii8+PC9zdmc+Cg=="
+   },
+   "permissions": [],
+   "server": false,
+   "size": 1417,
+   "files": {
+    "app.json": {
+     "size": 831,
+     "sha256": "81a78ce3a927750ae5acedefe2a9454a65202162b07412a9e5299b07a5f0af6c"
+    },
+    "icon.svg": {
+     "size": 586,
+     "sha256": "a788f7dfa8beed7b2d543ebbe5b3365a6100d9dd3e28569f51c9a438218b0e9c"
+    }
+   }
+  },
+  {
+   "id": "calc",
+   "name": {
+    "ru": "Калькулятор",
+    "en": "Calculator",
+    "uk": "Калькулятор",
+    "be": "Калькулятар"
+   },
+   "version": "1.0.0",
+   "description": {
+    "ru": "Выражения, история и перевод величин, в том числе юнитов Source.",
+    "en": "Expressions, history and unit conversion, Source units too.",
+    "uk": "Вирази, історія та переведення величин, зокрема юнітів Source.",
+    "be": "Выразы, гісторыя і перавод велічынь, у тым ліку юнітаў Source."
+   },
+   "icon": {
+    "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjNWI2NDgwIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMmIzMTQ2Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9InVybCgjZykiLz48cmVjdCB4PSIxMyIgeT0iMTIiIHdpZHRoPSIzOCIgaGVpZ2h0PSIxMiIgcng9IjQiIGZpbGw9IiNiZmU5ZDgiLz48ZyBmaWxsPSIjZmZmIj48cmVjdCB4PSIxMyIgeT0iMjkiIHdpZHRoPSIxMCIgaGVpZ2h0PSI5IiByeD0iMyIvPjxyZWN0IHg9IjI3IiB5PSIyOSIgd2lkdGg9IjEwIiBoZWlnaHQ9IjkiIHJ4PSIzIi8+PHJlY3QgeD0iMTMiIHk9IjQzIiB3aWR0aD0iMTAiIGhlaWdodD0iOSIgcng9IjMiLz48cmVjdCB4PSIyNyIgeT0iNDMiIHdpZHRoPSIxMCIgaGVpZ2h0PSI5IiByeD0iMyIvPjwvZz48cmVjdCB4PSI0MSIgeT0iMjkiIHdpZHRoPSIxMCIgaGVpZ2h0PSIyMyIgcng9IjMiIGZpbGw9IiNmZjlkNDYiLz48L3N2Zz4K"
+   },
+   "permissions": [
+    "storage"
+   ],
+   "server": false,
+   "size": 16722,
+   "files": {
+    "app.js": {
+     "size": 5576,
+     "sha256": "7650a837a02b26620c8521a15acc3f32c01c838065231f012e589986a394387f"
+    },
+    "app.json": {
+     "size": 861,
+     "sha256": "653e6da98ae5928d00df6d9505c02ec32186e8758a2f4a18284c99198897f6f8"
+    },
+    "icon.svg": {
+     "size": 630,
+     "sha256": "405cc700bf068fe7496b0ba4bfa2cc35f6cc6ca661b8e42640e1a344476899d7"
+    },
+    "index.html": {
+     "size": 712,
+     "sha256": "e8b32b1bdb3cd8c53877b741109748b2319a1b2dc91b84d68c5dc6c46856b55e"
+    },
+    "math.js": {
+     "size": 2736,
+     "sha256": "148bdf61bcc470f451ebe666fdbfd7170a70c356b488efd1cf9622b26497f6e2"
+    },
+    "style.css": {
+     "size": 2141,
+     "sha256": "7b4385e33969954cd487888f1fafe5ccf4d7ac472536744c88d1d154c71688a1"
+    },
+    "locales/be.json": {
+     "size": 1063,
+     "sha256": "a7e42fa66ef4146b26a69ebee46649fd598dbe19983532f2bb5c954b9b25165b"
+    },
+    "locales/en.json": {
+     "size": 858,
+     "sha256": "e26ac2f0ccd1106c6ae0b071fec35d04ab46af1fcac529403578e1efcdd4b6af"
+    },
+    "locales/ru.json": {
+     "size": 1063,
+     "sha256": "847fd3939572aeabf1261ee5dd50ea525328aff3d14fa0693edc4b33376c0fc0"
+    },
+    "locales/uk.json": {
+     "size": 1082,
+     "sha256": "8857a47286172b0334b1fb65edc356acdc8318844dbf4ea6aa1fc9035ef8ed65"
+    }
+   }
+  },
+  {
+   "id": "chess",
+   "name": {
+    "ru": "Шахматы и шашки",
+    "en": "Chess & Checkers",
+    "uk": "Шахи та шашки",
+    "be": "Шахматы і шашкі"
+   },
+   "version": "1.0.0",
+   "description": {
+    "ru": "Партии с игроками сервера и с компьютером: шахматы и русские шашки.",
+    "en": "Chess and Russian checkers against players of the server or the computer.",
+    "uk": "Партії з гравцями сервера та з комп'ютером: шахи й російські шашки.",
+    "be": "Партыі з гульцамі сервера і з камп'ютарам: шахматы і рускія шашкі."
+   },
+   "icon": {
+    "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjOWE2YjQ1Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNWIzYTI2Ii8+PC9saW5lYXJHcmFkaWVudD48Y2xpcFBhdGggaWQ9ImMiPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE0Ii8+PC9jbGlwUGF0aD48L2RlZnM+PGcgY2xpcC1wYXRoPSJ1cmwoI2MpIj48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIGZpbGw9InVybCgjZykiLz48cGF0aCBkPSJNMCAwaDMydjMySDB6TTMyIDMyaDMydjMySDMyeiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjEzIi8+PC9nPjxwYXRoIGQ9Ik0xOCA1MmgyOHYtNUgxOHpNMjEgNDRoMjJjMS05LTEtMTQtNC0xOGwyLTktNyAzYy05IDEtMTQgOC0xNiAxNmw1IDQgOS01YzAgNC05IDUtMTEgOXoiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjI2IiByPSIxLjgwMCIgZmlsbD0iIzViM2EyNiIvPjwvc3ZnPgo="
+   },
+   "permissions": [
+    "notify",
+    "net",
+    "storage",
+    "players"
+   ],
+   "server": true,
+   "size": 55522,
+   "files": {
+    "app.js": {
+     "size": 12144,
+     "sha256": "4427bee0f5e2d55c112d4c200475e8d6cbad31b03b49ccb2e2575f27b3e86456"
+    },
+    "app.json": {
+     "size": 1039,
+     "sha256": "49887184511b84f93b2f52eb5565c3ff4448e817b33bdc6b564a3bf68e250100"
+    },
+    "board.js": {
+     "size": 5545,
+     "sha256": "d1c8fd0a3370ef87cecdecebb801232ad7cfe7c46d3ce0bd68521a561c21575a"
+    },
+    "icon.svg": {
+     "size": 590,
+     "sha256": "5042b2ae3a8a7af8baa643210f746417c35b9f29c8d2610a39c022b0c2bd6ae7"
+    },
+    "index.html": {
+     "size": 714,
+     "sha256": "6a4aa35ca37d3084e9ae265f1eefeafee2de89c7d0ddd55d67a01d5570aacf0a"
+    },
+    "rules.js": {
+     "size": 11311,
+     "sha256": "955b06db2df62e87322f0bb198bce8f90fc8ced830c2fe459d78e977e9af400b"
+    },
+    "style.css": {
+     "size": 5846,
+     "sha256": "c0a15a535e77ba6b6f32d45b3b77a38441b51d2d4a73ac1ca88bbfed81845eab"
+    },
+    "sv.lua": {
+     "size": 7070,
+     "sha256": "e3da817a14c58a6d7338cdd1faea9c2e27721117833f87361b44326049892cc0"
+    },
+    "locales/be.json": {
+     "size": 3037,
+     "sha256": "1faab176e4b6dc9db34142b603eb29cdf42508cfdeecb961e12d8da71cf2c8cf"
+    },
+    "locales/en.json": {
+     "size": 2150,
+     "sha256": "1d26b8ceca1ea0612edf49c20511e6da0813d753f4f5f04444988e26d82db719"
+    },
+    "locales/ru.json": {
+     "size": 3020,
+     "sha256": "ade2de025c77c035262b9b10e032ede298a9c6df59ae8c5223d5ec75416043ce"
+    },
+    "locales/uk.json": {
+     "size": 3056,
+     "sha256": "9034967ceb79030d15507c19b7e45220c98516086aedbaabac14a50428307155"
+    }
+   },
+   "server_optional": true,
+   "notes": {
+    "be": {
+     "chess": "Шахматы",
+     "checkers": "Рускія шашкі",
+     "white": "Белыя",
+     "black": "Чорныя",
+     "invite": "Паклікаць",
+     "games": "Партыі на серверы",
+     "wins": "Перамога: {1}",
+     "draw": "Прапанаваць нічыю",
+     "resign": "Здацца",
+     "n_invite": "Запрашэнне на партыю",
+     "n_invite_chess": "{1} кліча згуляць у шахматы",
+     "n_invite_checkers": "{1} кліча згуляць у шашкі",
+     "n_started": "Партыя пачалася",
+     "n_accepted": "{1} прымае выклік",
+     "n_declined": "Запрашэнне адхілена",
+     "n_declined_by": "{1} не будзе гуляць",
+     "n_turn": "Твой ход",
+     "n_moved": "{1} робіць ход",
+     "n_over": "Партыя скончана",
+     "n_draw": "Прапануюць нічыю",
+     "n_draw_by": "{1} прапануе нічыю"
+    },
+    "en": {
+     "chess": "Chess",
+     "checkers": "Russian checkers",
+     "white": "White",
+     "black": "Black",
+     "invite": "Invite",
+     "games": "Games on the server",
+     "wins": "{1} wins",
+     "draw": "Offer a draw",
+     "resign": "Resign",
+     "n_invite": "Invitation to a game",
+     "n_invite_chess": "{1} invites you to chess",
+     "n_invite_checkers": "{1} invites you to checkers",
+     "n_started": "The game has started",
+     "n_accepted": "{1} accepted",
+     "n_declined": "Invitation declined",
+     "n_declined_by": "{1} will not play",
+     "n_turn": "Your turn",
+     "n_moved": "{1} has moved",
+     "n_over": "The game is over",
+     "n_draw": "Draw offered",
+     "n_draw_by": "{1} offers a draw"
+    },
+    "ru": {
+     "chess": "Шахматы",
+     "checkers": "Русские шашки",
+     "white": "Белые",
+     "black": "Чёрные",
+     "invite": "Позвать",
+     "games": "Партии на сервере",
+     "wins": "Победа: {1}",
+     "draw": "Предложить ничью",
+     "resign": "Сдаться",
+     "n_invite": "Приглашение на партию",
+     "n_invite_chess": "{1} зовёт сыграть в шахматы",
+     "n_invite_checkers": "{1} зовёт сыграть в шашки",
+     "n_started": "Партия началась",
+     "n_accepted": "{1} принимает вызов",
+     "n_declined": "Приглашение отклонено",
+     "n_declined_by": "{1} не будет играть",
+     "n_turn": "Твой ход",
+     "n_moved": "{1} делает ход",
+     "n_over": "Партия окончена",
+     "n_draw": "Предлагают ничью",
+     "n_draw_by": "{1} предлагает ничью"
+    },
+    "uk": {
+     "chess": "Шахи",
+     "checkers": "Російські шашки",
+     "white": "Білі",
+     "black": "Чорні",
+     "invite": "Запросити",
+     "games": "Партії на сервері",
+     "wins": "Перемога: {1}",
+     "draw": "Запропонувати нічию",
+     "resign": "Здатися",
+     "n_invite": "Запрошення на партію",
+     "n_invite_chess": "{1} кличе зіграти в шахи",
+     "n_invite_checkers": "{1} кличе зіграти в шашки",
+     "n_started": "Партія почалася",
+     "n_accepted": "{1} приймає виклик",
+     "n_declined": "Запрошення відхилено",
+     "n_declined_by": "{1} не гратиме",
+     "n_turn": "Твій хід",
+     "n_moved": "{1} робить хід",
+     "n_over": "Партію закінчено",
+     "n_draw": "Пропонують нічию",
+     "n_draw_by": "{1} пропонує нічию"
+    }
+   }
+  },
+  {
+   "id": "g2048",
+   "name": {
+    "ru": "2048",
+    "en": "2048",
+    "uk": "2048",
+    "be": "2048"
+   },
+   "version": "1.0.0",
+   "description": {
+    "ru": "Складывай одинаковые плитки",
+    "en": "Merge equal tiles",
+    "uk": "Складай однакові плитки",
+    "be": "Складвай аднолькавыя пліткі"
+   },
+   "icon": {
+    "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiM1YTNhMWYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMyZjFmMTQiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgcng9IjI0IiBmaWxsPSJ1cmwoI2cpIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTggMTgpIHNjYWxlKC42NCkiPjxyZWN0IHg9IjgiIHk9IjgiIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCIgcng9IjciIGZpbGw9IiNmZmI4NGEiLz48cmVjdCB4PSI1MiIgeT0iOCIgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiByeD0iNyIgZmlsbD0iIzNhNDE1NCIvPjxyZWN0IHg9IjgiIHk9IjUyIiB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHJ4PSI3IiBmaWxsPSIjM2E0MTU0Ii8+PHJlY3QgeD0iNTIiIHk9IjUyIiB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHJ4PSI3IiBmaWxsPSIjZjA3MDRhIi8+PHRleHQgeD0iMjgiIHk9IjM2IiBmb250LXNpemU9IjIyIiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZmZmIj4yPC90ZXh0Pjx0ZXh0IHg9IjcyIiB5PSI4MCIgZm9udC1zaXplPSIyMiIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZmZiI+ODwvdGV4dD48L2c+PC9zdmc+Cg=="
+   },
+   "permissions": [
+    "notify",
+    "net",
+    "storage",
+    "players"
+   ],
+   "server": true,
+   "size": 23567,
+   "files": {
+    "app.js": {
+     "size": 5338,
+     "sha256": "6b6b1912afa3f4d9a8b98bad77e71102439d9497ac93c54f98e8c90d78a90c87"
+    },
+    "app.json": {
+     "size": 712,
+     "sha256": "668545a877ccfded2408d0ecd55209b6d09a54077cb6f263d2ef4569789da51d"
+    },
+    "common.js": {
+     "size": 1018,
+     "sha256": "ca924254648a4f827a586f3e624bf30c9eae8e4a6c0c7ea43cf9689d414ed4d1"
+    },
+    "game.js": {
+     "size": 3262,
+     "sha256": "51b00ea5bf109cfc0ffc5cd06905bcddcfd35f59af3205bafe64750527ee6b08"
+    },
+    "icon.svg": {
+     "size": 778,
+     "sha256": "d479f2ab72669ca989f74708a893e0593a773e763dbfc3e7dbf2efd32f5d226e"
+    },
+    "index.html": {
+     "size": 724,
+     "sha256": "b01a9a48749c1cc3074e389a34191953dc751c41b587a66069bbad57544cdf6f"
+    },
+    "style.css": {
+     "size": 4952,
+     "sha256": "9ea703bc546aafa3db075e21f52a1bc4141043b7b596b1c4cb55e0e1a5956b61"
+    },
+    "sv.lua": {
+     "size": 2840,
+     "sha256": "95a19369ea369c90189bb708e0602faf588d2262782bd3112fd873d361850795"
+    },
+    "locales/be.json": {
+     "size": 1097,
+     "sha256": "92f75f7db63cabd7c2f0ea65ddfb93f51a64fd7de6dd27cc4c651886f621e3d0"
+    },
+    "locales/en.json": {
+     "size": 725,
+     "sha256": "3ff190c013ed3338059d9529ba3d249260f906904934b7cd925108b3be910cc1"
+    },
+    "locales/ru.json": {
+     "size": 1070,
+     "sha256": "c231ae71adf5206c9c8baa168bf3e7541faafd689e4cde95818b8b5f7c1171ff"
+    },
+    "locales/uk.json": {
+     "size": 1051,
+     "sha256": "8afcc72cceecf606e069428d6b64c63459a401fc81bda6b1eb2afd18e16b7b3e"
+    }
+   },
+   "server_optional": true,
+   "notes": {
+    "be": {
+     "score": "Ачкі",
+     "mines": "Міны",
+     "beaten": "Твой рэкорд пабіты",
+     "beaten_by": "{1} у «2048»: {2}"
+    },
+    "en": {
+     "score": "Score",
+     "mines": "Mines",
+     "beaten": "Your record is beaten",
+     "beaten_by": "{1} in 2048: {2}"
+    },
+    "ru": {
+     "score": "Очки",
+     "mines": "Мины",
+     "beaten": "Твой рекорд побит",
+     "beaten_by": "{1} в «2048»: {2}"
+    },
+    "uk": {
+     "score": "Очки",
+     "mines": "Міни",
+     "beaten": "Твій рекорд побито",
+     "beaten_by": "{1} у «2048»: {2}"
+    }
+   }
+  },
+  {
+   "id": "mines",
+   "name": {
+    "ru": "Сапёр",
+    "en": "Minesweeper",
+    "uk": "Сапер",
+    "be": "Сапёр"
+   },
+   "version": "1.0.0",
+   "description": {
+    "ru": "Открой всё поле на время",
+    "en": "Clear the field against time",
+    "uk": "Відкрий усе поле на час",
+    "be": "Адкрый усё поле на час"
+   },
+   "icon": {
+    "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMzYjQ1NjAiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxZTI0MzMiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgcng9IjI0IiBmaWxsPSJ1cmwoI2cpIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTggMTgpIHNjYWxlKC42NCkiPjxjaXJjbGUgY3g9IjUwIiBjeT0iNTQiIHI9IjI0IiBmaWxsPSIjYTBhOGMwIi8+PHBhdGggZD0iTTUwIDE2djc2TTEyIDU0aDc2TTIzIDI3bDU0IDU0TTc3IDI3TDIzIDgxIiBzdHJva2U9IiNhMGE4YzAiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iNDIiIGN5PSI0NiIgcj0iNiIgZmlsbD0iI2ZmZiIvPjwvZz48L3N2Zz4K"
+   },
+   "permissions": [
+    "notify",
+    "net",
+    "storage",
+    "players"
+   ],
+   "server": true,
+   "size": 23043,
+   "files": {
+    "app.js": {
+     "size": 5338,
+     "sha256": "6b6b1912afa3f4d9a8b98bad77e71102439d9497ac93c54f98e8c90d78a90c87"
+    },
+    "app.json": {
+     "size": 726,
+     "sha256": "d89eac5ac7de494005fd7e9a2a00cce808f441742035c74ed0a8bcd6aa94a2a2"
+    },
+    "common.js": {
+     "size": 1018,
+     "sha256": "ca924254648a4f827a586f3e624bf30c9eae8e4a6c0c7ea43cf9689d414ed4d1"
+    },
+    "game.js": {
+     "size": 2883,
+     "sha256": "1b4e22df93f86b764c451135ee44f7edb88a5cfececaa60ee704a8d2c4fbfd3b"
+    },
+    "icon.svg": {
+     "size": 531,
+     "sha256": "9f8065248a3809eee87370b54100f8e067b9c4611921c95288c2238a735b80be"
+    },
+    "index.html": {
+     "size": 724,
+     "sha256": "b01a9a48749c1cc3074e389a34191953dc751c41b587a66069bbad57544cdf6f"
+    },
+    "style.css": {
+     "size": 4952,
+     "sha256": "9ea703bc546aafa3db075e21f52a1bc4141043b7b596b1c4cb55e0e1a5956b61"
+    },
+    "sv.lua": {
+     "size": 2840,
+     "sha256": "95a19369ea369c90189bb708e0602faf588d2262782bd3112fd873d361850795"
+    },
+    "locales/be.json": {
+     "size": 1098,
+     "sha256": "d8b1f0bf0ecdc87507dc3ff23e5daa3890ad59e288d05290e3834e660a15cae2"
+    },
+    "locales/en.json": {
+     "size": 753,
+     "sha256": "00d3e08454c61ad632431d82887b5d1186307c01b24b78a813f107763f073a63"
+    },
+    "locales/ru.json": {
+     "size": 1078,
+     "sha256": "c27f9f50a582886e53ec451b32f59e933e0a526fb7b7512b5e9baf8d8ccab539"
+    },
+    "locales/uk.json": {
+     "size": 1102,
+     "sha256": "fed94b09bceae91904e551f66899d590c23a7bd93ef900b36a14397417a94f04"
+    }
+   },
+   "server_optional": true,
+   "notes": {
+    "be": {
+     "score": "Ачкі",
+     "mines": "Міны",
+     "beaten": "Твой рэкорд пабіты",
+     "beaten_by": "{1} у «Сапёры»: {2} с"
+    },
+    "en": {
+     "score": "Score",
+     "mines": "Mines",
+     "beaten": "Your record is beaten",
+     "beaten_by": "{1} in Minesweeper: {2} s"
+    },
+    "ru": {
+     "score": "Очки",
+     "mines": "Мины",
+     "beaten": "Твой рекорд побит",
+     "beaten_by": "{1} в «Сапёре»: {2} с"
+    },
+    "uk": {
+     "score": "Очки",
+     "mines": "Міни",
+     "beaten": "Твій рекорд побито",
+     "beaten_by": "{1} у «Сапері»: {2} с"
+    }
+   }
+  },
+  {
+   "id": "music",
+   "name": {
+    "ru": "Музыка",
+    "en": "Music",
+    "uk": "Музика",
+    "be": "Музыка"
+   },
+   "version": "1.0.0",
+   "description": {
+    "ru": "Плеер музыки из «Документов»: mp3, ogg, opus, wav, flac.",
+    "en": "A player for music in Documents: mp3, ogg, opus, wav, flac.",
+    "uk": "Програвач музики з «Документів»: mp3, ogg, opus, wav, flac.",
+    "be": "Прайгравальнік музыкі з «Дакументаў»: mp3, ogg, opus, wav, flac."
+   },
+   "icon": {
+    "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5NiA5NiI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmY1ZjhhIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjN2E0ZGZmIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9Ijk2IiBoZWlnaHQ9Ijk2IiByeD0iMjQiIGZpbGw9InVybCgjZykiLz48cGF0aCBkPSJNNDAgMjRsMzItN3Y0NGE5IDkgMCAxIDEtNi04LjVWMzFsLTIwIDQuNVY2N2E5IDkgMCAxIDEtNi04LjV6IiBmaWxsPSIjZmZmIi8+PC9zdmc+Cg=="
+   },
+   "permissions": [
+    "notify",
+    "files",
+    "storage"
+   ],
+   "server": false,
+   "size": 22816,
+   "files": {
+    "app.js": {
+     "size": 11775,
+     "sha256": "8c47dba9395de6f1e9d34aeec73a518e53298d0c8c6e51c6d309f9508d2dd337"
+    },
+    "app.json": {
+     "size": 932,
+     "sha256": "8cc8292c4bd9a0aeb95c2d3accdc4c3dda8858b3988dd65d56fa02f20de5fe1e"
+    },
+    "icon.svg": {
+     "size": 364,
+     "sha256": "7a048c2296d5bdcc13540e31555cc9a0d2d0268736fccb1ef344d17cc18f1b3d"
+    },
+    "index.html": {
+     "size": 1302,
+     "sha256": "555a88314324b81530b4b8cef15bfa184c67f310828026a0a15ec2ed844c2735"
+    },
+    "style.css": {
+     "size": 4694,
+     "sha256": "eb6e7d0daee4e80c401bb4f96ea4f20134b27c74a7f736a21ff0480359311c21"
+    },
+    "locales/be.json": {
+     "size": 1026,
+     "sha256": "b52f37057a2fa32b52e7c3264de91af4ddd66249e200ff3e3dc287434542d354"
+    },
+    "locales/en.json": {
+     "size": 661,
+     "sha256": "c46a8acb627cf68400a5f1f8c577ff1a8aa62a7fe479224c9f2aaae9a1d80984"
+    },
+    "locales/ru.json": {
+     "size": 1030,
+     "sha256": "e2e182f89ed2f24be84658a6f018d437f7800b07882b96c715d5a6c766266cbe"
+    },
+    "locales/uk.json": {
+     "size": 1032,
+     "sha256": "894956234293b6350f3d3d7cd57df449bf925436691e8701715597c41c4958e1"
+    }
+   },
+   "opens": [
+    "mp3",
+    "ogg",
+    "oga",
+    "opus",
+    "wav",
+    "flac",
+    "webm"
+   ]
+  },
+  {
    "id": "notes",
    "name": {
     "ru": "Блокнот",
@@ -122,6 +673,402 @@
     "locales/uk.json": {
      "size": 115,
      "sha256": "0dd25272b923abf81b4a784b4ddc8aa7f2d4fdf654ce572f4ce4f72144864a9a"
+    }
+   },
+   "server_optional": false,
+   "notes": {
+    "be": {
+     "title": "Агульны лічыльнік",
+     "milestone": "ужо {1}!"
+    },
+    "en": {
+     "title": "Shared counter",
+     "milestone": "{1} already!"
+    },
+    "ru": {
+     "title": "Общий счётчик",
+     "milestone": "уже {1}!"
+    },
+    "uk": {
+     "title": "Спільний лічильник",
+     "milestone": "вже {1}!"
+    }
+   }
+  },
+  {
+   "id": "snake",
+   "name": {
+    "ru": "Змейка",
+    "en": "Snake",
+    "uk": "Змійка",
+    "be": "Змейка"
+   },
+   "version": "1.0.0",
+   "description": {
+    "ru": "Ешь и не врезайся",
+    "en": "Eat and do not crash",
+    "uk": "Їж і не врізайся",
+    "be": "Еш і не ўразайся"
+   },
+   "icon": {
+    "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMxZjVhM2EiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxMjMzMjIiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgcng9IjI0IiBmaWxsPSJ1cmwoI2cpIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTggMTgpIHNjYWxlKC42NCkiPjxwYXRoIGQ9Ik0xNCA3Nmg0MmExNCAxNCAwIDAgMCAwLTI4SDQwYTE0IDE0IDAgMCAxIDAtMjhoMjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzQ2Yzg3OCIgc3Ryb2tlLXdpZHRoPSIxNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iNzAiIGN5PSIxNyIgcj0iMi41MDAiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI4NiIgY3k9IjYyIiByPSI4IiBmaWxsPSIjZjA1NTVmIi8+PC9nPjwvc3ZnPgo="
+   },
+   "permissions": [
+    "notify",
+    "net",
+    "storage",
+    "players"
+   ],
+   "server": true,
+   "size": 22586,
+   "files": {
+    "app.js": {
+     "size": 5338,
+     "sha256": "6b6b1912afa3f4d9a8b98bad77e71102439d9497ac93c54f98e8c90d78a90c87"
+    },
+    "app.json": {
+     "size": 681,
+     "sha256": "415826f1ce5f2c2df757d11f4bb3e133a6ed5211cb43196413d84214378e46ae"
+    },
+    "common.js": {
+     "size": 1018,
+     "sha256": "ca924254648a4f827a586f3e624bf30c9eae8e4a6c0c7ea43cf9689d414ed4d1"
+    },
+    "game.js": {
+     "size": 2726,
+     "sha256": "7739eececff037d50a99a1cfc4ad2b7701b6b99ef6143d76c2d9c05f72dbc6f7"
+    },
+    "icon.svg": {
+     "size": 578,
+     "sha256": "19e8e523778f273797833f9410ab1f8b8c8b91392ae86c913ef51c080eb29e8c"
+    },
+    "index.html": {
+     "size": 724,
+     "sha256": "b01a9a48749c1cc3074e389a34191953dc751c41b587a66069bbad57544cdf6f"
+    },
+    "style.css": {
+     "size": 4952,
+     "sha256": "9ea703bc546aafa3db075e21f52a1bc4141043b7b596b1c4cb55e0e1a5956b61"
+    },
+    "sv.lua": {
+     "size": 2840,
+     "sha256": "95a19369ea369c90189bb708e0602faf588d2262782bd3112fd873d361850795"
+    },
+    "locales/be.json": {
+     "size": 1033,
+     "sha256": "a7504e9d0084693a037bb74cf1ceed376bdcec3d04495c562aaae887b20b5d27"
+    },
+    "locales/en.json": {
+     "size": 692,
+     "sha256": "74a8e88ccc719e8221fd21b05cbcfecee0118f5caf353fa3e792bdf0e2a1fb82"
+    },
+    "locales/ru.json": {
+     "size": 1001,
+     "sha256": "d2cf4d0a7edad6ba511ab6f1878436761f19d12c8cd814715d4c5b8fb8f13452"
+    },
+    "locales/uk.json": {
+     "size": 1003,
+     "sha256": "210b50175ca28bdf0705c3752ef1632366999e240f0e6340dc8e104f89cb493f"
+    }
+   },
+   "server_optional": true,
+   "notes": {
+    "be": {
+     "score": "Ачкі",
+     "mines": "Міны",
+     "beaten": "Твой рэкорд пабіты",
+     "beaten_by": "{1} у «Змейцы»: {2}"
+    },
+    "en": {
+     "score": "Score",
+     "mines": "Mines",
+     "beaten": "Your record is beaten",
+     "beaten_by": "{1} in Snake: {2}"
+    },
+    "ru": {
+     "score": "Очки",
+     "mines": "Мины",
+     "beaten": "Твой рекорд побит",
+     "beaten_by": "{1} в «Змейке»: {2}"
+    },
+    "uk": {
+     "score": "Очки",
+     "mines": "Міни",
+     "beaten": "Твій рекорд побито",
+     "beaten_by": "{1} у «Змійці»: {2}"
+    }
+   }
+  },
+  {
+   "id": "tetris",
+   "name": {
+    "ru": "Тетрис",
+    "en": "Tetris",
+    "uk": "Тетріс",
+    "be": "Тэтрыс"
+   },
+   "version": "1.0.0",
+   "description": {
+    "ru": "Собирай полные линии",
+    "en": "Fill whole lines",
+    "uk": "Збирай повні лінії",
+    "be": "Збірай поўныя лініі"
+   },
+   "icon": {
+    "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMxZjNhNmUiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNDIxM2YiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgcng9IjI0IiBmaWxsPSJ1cmwoI2cpIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTggMTgpIHNjYWxlKC42NCkiPjxyZWN0IHg9IjEwIiB5PSI1MCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjNWM3Y2ZmIi8+PHJlY3QgeD0iMTAiIHk9IjcwIiB3aWR0aD0iNjAiIGhlaWdodD0iMjAiIGZpbGw9IiM1YzdjZmYiLz48cmVjdCB4PSI1MCIgeT0iMTAiIHdpZHRoPSIyMCIgaGVpZ2h0PSI0MCIgZmlsbD0iIzQ2ZDJmMCIvPjxyZWN0IHg9IjUwIiB5PSI1MCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjNDZkMmYwIi8+PHJlY3QgeD0iNzAiIHk9IjUwIiB3aWR0aD0iMjAiIGhlaWdodD0iNDAiIGZpbGw9IiNmZmQyNGEiLz48L2c+PC9zdmc+Cg=="
+   },
+   "permissions": [
+    "notify",
+    "net",
+    "storage",
+    "players"
+   ],
+   "server": true,
+   "size": 23779,
+   "files": {
+    "app.js": {
+     "size": 5338,
+     "sha256": "6b6b1912afa3f4d9a8b98bad77e71102439d9497ac93c54f98e8c90d78a90c87"
+    },
+    "app.json": {
+     "size": 698,
+     "sha256": "4c2c4e25db9b254196c4bcfa747ff9fed0e7ad16a638cf408f848b3e8d5cd670"
+    },
+    "common.js": {
+     "size": 1018,
+     "sha256": "ca924254648a4f827a586f3e624bf30c9eae8e4a6c0c7ea43cf9689d414ed4d1"
+    },
+    "game.js": {
+     "size": 3876,
+     "sha256": "513a7112636e67d14dab9c576c33a14a0d474009c2c0798f5664cfe4daa4a2de"
+    },
+    "icon.svg": {
+     "size": 625,
+     "sha256": "518acfec8873428148efdf6d408b2422f29adc502655c73f06449360b28d978f"
+    },
+    "index.html": {
+     "size": 724,
+     "sha256": "b01a9a48749c1cc3074e389a34191953dc751c41b587a66069bbad57544cdf6f"
+    },
+    "style.css": {
+     "size": 4952,
+     "sha256": "9ea703bc546aafa3db075e21f52a1bc4141043b7b596b1c4cb55e0e1a5956b61"
+    },
+    "sv.lua": {
+     "size": 2840,
+     "sha256": "95a19369ea369c90189bb708e0602faf588d2262782bd3112fd873d361850795"
+    },
+    "locales/be.json": {
+     "size": 1025,
+     "sha256": "62ff70b56deaad06a8a9e0cb52c940ac27435967675b25255e6bfac7935f0e07"
+    },
+    "locales/en.json": {
+     "size": 677,
+     "sha256": "d4d4285cfd87651e4575c2d4090a02dec441b36cb50e33e032f34c013c33d05d"
+    },
+    "locales/ru.json": {
+     "size": 1001,
+     "sha256": "232fee808306a19fc20caa88ba108ecd2f5cb511dcc7560706e5e28cd1bce744"
+    },
+    "locales/uk.json": {
+     "size": 1005,
+     "sha256": "8b3b9fef036b787f884512258d3468238d6b2b1dbbe01104b50287c7cb4bb3a6"
+    }
+   },
+   "server_optional": true,
+   "notes": {
+    "be": {
+     "score": "Ачкі",
+     "mines": "Міны",
+     "beaten": "Твой рэкорд пабіты",
+     "beaten_by": "{1} у «Тэтрысе»: {2}"
+    },
+    "en": {
+     "score": "Score",
+     "mines": "Mines",
+     "beaten": "Your record is beaten",
+     "beaten_by": "{1} in Tetris: {2}"
+    },
+    "ru": {
+     "score": "Очки",
+     "mines": "Мины",
+     "beaten": "Твой рекорд побит",
+     "beaten_by": "{1} в «Тетрисе»: {2}"
+    },
+    "uk": {
+     "score": "Очки",
+     "mines": "Міни",
+     "beaten": "Твій рекорд побито",
+     "beaten_by": "{1} у «Тетрісі»: {2}"
+    }
+   }
+  },
+  {
+   "id": "translate",
+   "name": {
+    "ru": "Переводчик",
+    "en": "Translator",
+    "uk": "Перекладач",
+    "be": "Перакладчык"
+   },
+   "version": "1.0.0",
+   "description": {
+    "ru": "Перевод текста через DeepL.",
+    "en": "Text translation by DeepL.",
+    "uk": "Переклад тексту через DeepL.",
+    "be": "Пераклад тэксту праз DeepL."
+   },
+   "icon": {
+    "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjNGFhM2ZmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMjU1N2M5Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9InVybCgjZykiLz48cGF0aCBkPSJNMTIgMTRoMjRhNCA0IDAgMCAxIDQgNHYxNGE0IDQgMCAwIDEtNCA0SDIybC03IDZ2LTZoLTNhNCA0IDAgMCAxLTQtNFYxOGE0IDQgMCAwIDEgNC00eiIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik0xOSAzMWw1LTEyIDUgMTJNMjEgMjdoNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjU1N2M5IiBzdHJva2Utd2lkdGg9IjIuNjAwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNNDQgMjZoOGE0IDQgMCAwIDEgNCA0djE0YTQgNCAwIDAgMS00IDRoLTJ2NmwtNy02SDMwYTQgNCAwIDAgMS00LTR2LTNoMTJhNyA3IDAgMCAwIDYtN3oiIGZpbGw9IiNiY2Q5ZmYiLz48L3N2Zz4K"
+   },
+   "permissions": [
+    "translate",
+    "storage",
+    "chat.send"
+   ],
+   "server": false,
+   "size": 13227,
+   "files": {
+    "app.js": {
+     "size": 6504,
+     "sha256": "b7cb8979ad525fdb746aca7f3213f84be345305aa5627f4bef27ceb53e6b41b6"
+    },
+    "app.json": {
+     "size": 684,
+     "sha256": "73d8b9d166c9c8194039336debffaf13b48892a41d57050e6f492491f2fecd0d"
+    },
+    "icon.svg": {
+     "size": 636,
+     "sha256": "cb9d58bc46591ffddb1e6028c85cc33057e1a09f32bbb212eae2db1fee2e1650"
+    },
+    "index.html": {
+     "size": 965,
+     "sha256": "998f7951d2254256d23ffc1845cc34d09e54f8fb4db9808428f7f102aea423f3"
+    },
+    "style.css": {
+     "size": 2222,
+     "sha256": "1207ceca481c2f0e5c9f05e3a0f86c6bbd475bd8683244c29e70e347c3be788f"
+    },
+    "locales/be.json": {
+     "size": 604,
+     "sha256": "9ebdd8c6280f2cb95271d8b087761a1bde91525658316de1f76c5134d0753074"
+    },
+    "locales/en.json": {
+     "size": 397,
+     "sha256": "c2196f23c2e59ea1ca75ce434a44553660804a93d9e8269ccb48885932ebf84f"
+    },
+    "locales/ru.json": {
+     "size": 610,
+     "sha256": "0c066cbd18806624ef40bbb780360a6c2bed06a1a78f8f999ac3a2b79bbfa2a8"
+    },
+    "locales/uk.json": {
+     "size": 605,
+     "sha256": "23166ff7596d03f2ad071c108fa2676e6d656451b8f0f7c7797b3f3b889b3a3a"
+    }
+   }
+  },
+  {
+   "id": "writer",
+   "name": {
+    "ru": "Заметки",
+    "en": "Notes",
+    "uk": "Нотатки",
+    "be": "Нататкі"
+   },
+   "version": "1.0.0",
+   "description": {
+    "ru": "Заметки в формате Markdown с просмотром рядом.",
+    "en": "Markdown notes with a live preview.",
+    "uk": "Нотатки у форматі Markdown з переглядом поруч.",
+    "be": "Нататкі ў фармаце Markdown з праглядам побач."
+   },
+   "icon": {
+    "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjYTk4YmZmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNmE0NWUwIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9InVybCgjZykiLz48cmVjdCB4PSIxNCIgeT0iMTIiIHdpZHRoPSIzMiIgaGVpZ2h0PSI0MCIgcng9IjUiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNMjAgMjJoMjBNMjAgMjloMjBNMjAgMzZoMTIiIHN0cm9rZT0iI2I5YTllZSIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMzMgNDVsMi03IDE0LTE0YTMgMyAwIDAgMSA0LjUgMGwuNS41MDBhMyAzIDAgMCAxIDAgNC41MDBMNDAgNDN6IiBmaWxsPSIjZmZjMzVjIiBzdHJva2U9IiM1YTNhMDAiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9zdmc+Cg=="
+   },
+   "permissions": [
+    "notify",
+    "files",
+    "storage",
+    "links"
+   ],
+   "server": false,
+   "size": 31064,
+   "files": {
+    "app.js": {
+     "size": 13282,
+     "sha256": "b4194c71cf04dff646b2813c1aed9eff186ccc1557707cb7b21ced0dfd1134ca"
+    },
+    "app.json": {
+     "size": 822,
+     "sha256": "ce581aacc005c5bd8c7d243824f7a3f0e38bea9b869d14dd0a72bd63b0dc43c9"
+    },
+    "icon.svg": {
+     "size": 589,
+     "sha256": "7c85b1b36cee6d01ef9177b961757fcdd3a65fa237c465616de086bb5a577434"
+    },
+    "index.html": {
+     "size": 1220,
+     "sha256": "df3824fc91596ffb6513f13abce413559a0ec0026fa293410c5264c6e40ec745"
+    },
+    "markdown.js": {
+     "size": 5936,
+     "sha256": "ced1060191868b4d3c396d7f0c267681ea282b19f92625e4c7bd89f8e7716203"
+    },
+    "style.css": {
+     "size": 5133,
+     "sha256": "25a6dc63f846522282a3b805a5315563f8d170a6cdc8334a08bb7565b3a33c75"
+    },
+    "locales/be.json": {
+     "size": 1104,
+     "sha256": "9d6d5c3980d103d9c1b14c2a11d95cc22045d61da5ea0d8100522624e636baa2"
+    },
+    "locales/en.json": {
+     "size": 748,
+     "sha256": "c03c8a7b6b20586c6300af6112ac3babcc3ebfb2c130a6bfe30bc9576e05dc83"
+    },
+    "locales/ru.json": {
+     "size": 1108,
+     "sha256": "3d3bd2ca703bc295ca510e3b6f2e6fe3d3aca4429ac257927edbb461fd97489f"
+    },
+    "locales/uk.json": {
+     "size": 1122,
+     "sha256": "91d97ca9c7f0f9b641c7237e41ad9ab3d78d39fbdcb1e4bb81cceeeb8188b72d"
+    }
+   },
+   "opens": [
+    "md",
+    "markdown"
+   ]
+  },
+  {
+   "id": "youtube",
+   "name": {
+    "ru": "YouTube",
+    "en": "YouTube",
+    "uk": "YouTube",
+    "be": "YouTube"
+   },
+   "version": "1.0.0",
+   "description": {
+    "ru": "Мобильная версия YouTube без панели браузера.",
+    "en": "The mobile YouTube site without a browser bar.",
+    "uk": "Мобільна версія YouTube без панелі браузера.",
+    "be": "Мабільная версія YouTube без панэлі браўзера."
+   },
+   "icon": {
+    "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5NiA5NiI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmY0ZDRkIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYzQxNjE2Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9Ijk2IiBoZWlnaHQ9Ijk2IiByeD0iMjQiIGZpbGw9InVybCgjZykiLz48cmVjdCB4PSIxOCIgeT0iMjgiIHdpZHRoPSI2MCIgaGVpZ2h0PSI0MCIgcng9IjEyIiBmaWxsPSIjZmZmIi8+PHBhdGggZD0iTTQyIDM4djIwbDE3LTEweiIgZmlsbD0iI2Q2MWYxZiIvPjwvc3ZnPgo="
+   },
+   "permissions": [],
+   "server": false,
+   "size": 1326,
+   "files": {
+    "app.json": {
+     "size": 940,
+     "sha256": "30e7af09cd361a04d2870abb10c72a4ef650ce7bf92d5e17e623e22166d0ffed"
+    },
+    "icon.svg": {
+     "size": 386,
+     "sha256": "2fb5153c85220cc7cbc1161c35efd0b549b7b0a75aca5b00d8327302524462b1"
     }
    }
   }

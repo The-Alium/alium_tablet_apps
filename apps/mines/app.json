@@ -1,0 +1,31 @@
+{
+    "id": "mines",
+    "name": {
+        "ru": "Сапёр",
+        "en": "Minesweeper",
+        "uk": "Сапер",
+        "be": "Сапёр"
+    },
+    "description": {
+        "ru": "Открой всё поле на время",
+        "en": "Clear the field against time",
+        "uk": "Відкрий усе поле на час",
+        "be": "Адкрый усё поле на час"
+    },
+    "version": "1.0.0",
+    "default_locale": "en",
+    "icon": "icon.svg",
+    "stats": "arcade",
+    "permissions": [
+        "notify",
+        "net",
+        "storage",
+        "players"
+    ],
+    "entry": {
+        "html": "index.html",
+        "sv": "sv.lua"
+    },
+    "order": 23,
+    "server_optional": true
+}

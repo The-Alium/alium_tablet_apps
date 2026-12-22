@@ -1,0 +1,31 @@
+{
+    "id": "g2048",
+    "name": {
+        "ru": "2048",
+        "en": "2048",
+        "uk": "2048",
+        "be": "2048"
+    },
+    "description": {
+        "ru": "Складывай одинаковые плитки",
+        "en": "Merge equal tiles",
+        "uk": "Складай однакові плитки",
+        "be": "Складвай аднолькавыя пліткі"
+    },
+    "version": "1.0.0",
+    "default_locale": "en",
+    "icon": "icon.svg",
+    "stats": "arcade",
+    "permissions": [
+        "notify",
+        "net",
+        "storage",
+        "players"
+    ],
+    "entry": {
+        "html": "index.html",
+        "sv": "sv.lua"
+    },
+    "order": 22,
+    "server_optional": true
+}

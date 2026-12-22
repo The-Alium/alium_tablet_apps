@@ -1,0 +1,16 @@
+{
+ "name": "Music",
+ "library": "Music",
+ "tracks": "{1} tracks",
+ "rescan": "Refresh",
+ "empty": "No music in Documents. Download an mp3 or ogg with the browser ( it goes to Documents/downloads ) or put files into garrysmod/data/alium_tablet/files.",
+ "nothing": "Nothing playing",
+ "play": "Play / pause",
+ "prev": "Previous",
+ "next": "Next",
+ "shuffle": "Shuffle",
+ "repeat": "Repeat: all, one track, off",
+ "cant_play": "Could not play {1}.",
+ "hint": "Music keeps playing in the background and with the tablet put away. Volume is in the speaker icon on top. Space pauses, arrows seek, right click on a track shows the file.",
+ "send": "Send to a player"
+}

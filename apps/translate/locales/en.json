@@ -1,0 +1,16 @@
+{
+ "auto": "Detect language",
+ "from": "From",
+ "into": "Into",
+ "find": "Find a language",
+ "hint": "Type or paste text. It goes to the server and to DeepL.",
+ "translate": "Translate",
+ "clear": "Clear",
+ "wait": "Translating…",
+ "copy": "Copy",
+ "copied": "Copied",
+ "to_chat": "To the common chat",
+ "sent": "Sent to the chat",
+ "left": "{1} left for today",
+ "clear_past": "Clear history"
+}

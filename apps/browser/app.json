@@ -1,0 +1,24 @@
+{
+    "id": "browser",
+    "name": {
+        "ru": "Браузер",
+        "en": "Browser",
+        "uk": "Браузер",
+        "be": "Браўзер"
+    },
+    "description": {
+        "ru": "Обычный браузер: адресная строка, назад, вперёд, обновить.",
+        "en": "A plain browser: address bar, back, forward, reload.",
+        "uk": "Звичайний браузер: адресний рядок, назад, вперед, оновити.",
+        "be": "Звычайны браўзер: адрасны радок, назад, наперад, абнавіць."
+    },
+    "version": "1.0.0",
+    "default_locale": "en",
+    "icon": "icon.svg",
+    "permissions": [],
+    "web": {
+        "url": "https://duckduckgo.com/",
+        "chrome": true
+    },
+    "order": 8
+}

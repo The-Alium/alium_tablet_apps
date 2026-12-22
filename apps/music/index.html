@@ -1,0 +1,26 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css"></head>
+<body>
+<section id="library">
+    <header><b data-i18n="library"></b><span id="count" class="dim"></span><button id="rescan" data-i18n="rescan"></button></header>
+    <div id="tracks" class="scroll"></div>
+</section>
+<section id="player">
+    <div id="cover"><div id="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+    <div id="title"></div>
+    <div id="artist" class="dim"></div>
+    <div id="seek" class="hit"><div id="seek-track"><div id="seek-fill"></div><div id="seek-knob"></div></div></div>
+    <div id="times" class="dim"><span id="t-pos">0:00</span><span id="t-len">0:00</span></div>
+    <div id="controls">
+        <button id="shuffle" class="small" data-i18n-title="shuffle"></button>
+        <button id="prev" data-i18n-title="prev"></button>
+        <button id="play" class="big" data-i18n-title="play"></button>
+        <button id="next" data-i18n-title="next"></button>
+        <button id="repeat" class="small" data-i18n-title="repeat"></button>
+    </div>
+    <button id="send" data-i18n-title="send"></button>
+    <div id="hint" class="dim" data-i18n="hint"></div>
+</section>
+<audio id="audio" preload="auto"></audio>
+<script src="app.js"></script>
+</body></html>

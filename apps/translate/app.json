@@ -1,0 +1,27 @@
+{
+    "id": "translate",
+    "name": {
+        "ru": "Переводчик",
+        "en": "Translator",
+        "uk": "Перекладач",
+        "be": "Перакладчык"
+    },
+    "description": {
+        "ru": "Перевод текста через DeepL.",
+        "en": "Text translation by DeepL.",
+        "uk": "Переклад тексту через DeepL.",
+        "be": "Пераклад тэксту праз DeepL."
+    },
+    "version": "1.0.0",
+    "default_locale": "en",
+    "icon": "icon.svg",
+    "permissions": [
+        "translate",
+        "storage",
+        "chat.send"
+    ],
+    "entry": {
+        "html": "index.html"
+    },
+    "order": 14
+}

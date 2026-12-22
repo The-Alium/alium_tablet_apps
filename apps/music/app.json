@@ -1,0 +1,36 @@
+{
+    "id": "music",
+    "name": {
+        "ru": "Музыка",
+        "en": "Music",
+        "uk": "Музика",
+        "be": "Музыка"
+    },
+    "description": {
+        "ru": "Плеер музыки из «Документов»: mp3, ogg, opus, wav, flac.",
+        "en": "A player for music in Documents: mp3, ogg, opus, wav, flac.",
+        "uk": "Програвач музики з «Документів»: mp3, ogg, opus, wav, flac.",
+        "be": "Прайгравальнік музыкі з «Дакументаў»: mp3, ogg, opus, wav, flac."
+    },
+    "version": "1.0.0",
+    "default_locale": "en",
+    "icon": "icon.svg",
+    "permissions": [
+        "notify",
+        "files",
+        "storage"
+    ],
+    "opens": [
+        "mp3",
+        "ogg",
+        "oga",
+        "opus",
+        "wav",
+        "flac",
+        "webm"
+    ],
+    "entry": {
+        "html": "index.html"
+    },
+    "order": 12
+}

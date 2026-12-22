@@ -6,10 +6,32 @@
 Every apps/<id>/app.json becomes an index entry with the list of files, their sizes and sha256:
 the tablet downloads exactly these files and checks them. Run it before every commit that changes an app.
 """
-import hashlib, json, os, sys
+import base64, hashlib, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 APPS = os.path.join(ROOT, "apps")
+
+
+def notes(manifest, folder):
+    """Strings the server part puts into notifications: they reach players who do not have the app."""
+    with open(os.path.join(folder, manifest["entry"]["sv"]), encoding="utf-8") as f:
+        used = re.findall(r'"(\w+)"( \.\.)?', f.read())  # a key, or the beginning of one
+    out, locales = {}, os.path.join(folder, "locales")
+    for name in sorted(os.listdir(locales)) if os.path.isdir(locales) else []:
+        with open(os.path.join(locales, name), encoding="utf-8") as f:
+            strings = json.load(f)
+        out[name[:-5]] = {k: v for k, v in strings.items()
+                          if any(k == u or (dots and len(u) > 2 and k.startswith(u)) for u, dots in used)}
+    return out
+
+
+def icon(manifest, folder):
+    value = manifest.get("icon")
+    if not isinstance(value, str):
+        return value
+    mime = {"svg": "image/svg+xml", "png": "image/png"}[value.rsplit(".", 1)[1]]
+    with open(os.path.join(folder, value), "rb") as f:
+        return {"url": f"data:{mime};base64," + base64.b64encode(f.read()).decode()}
 
 
 def entry(folder):
@@ -34,17 +56,23 @@ def entry(folder):
     for key in ("html", "sv"):
         if entry_points.get(key) and entry_points[key] not in files:
             sys.exit(f"{app_id}: entry.{key} '{entry_points[key]}' is missing")
-    return {
+    out = {
         "id": app_id,
         "name": manifest.get("name", app_id),
         "version": manifest["version"],
         "description": manifest.get("description", ""),
-        "icon": manifest.get("icon"),
+        "icon": icon(manifest, folder),
         "permissions": manifest.get("permissions", []),
         "server": bool(entry_points.get("sv")),
         "size": total,
         "files": files,
     }
+    if manifest.get("opens"):
+        out["opens"] = manifest["opens"]
+    if entry_points.get("sv"):
+        out["server_optional"] = manifest.get("server_optional") is True
+        out["notes"] = notes(manifest, folder)
+    return out
 
 
 def main():

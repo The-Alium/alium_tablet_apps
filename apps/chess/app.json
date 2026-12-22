@@ -1,0 +1,30 @@
+{
+    "id": "chess",
+    "name": {
+        "ru": "Шахматы и шашки",
+        "en": "Chess & Checkers",
+        "uk": "Шахи та шашки",
+        "be": "Шахматы і шашкі"
+    },
+    "description": {
+        "ru": "Партии с игроками сервера и с компьютером: шахматы и русские шашки.",
+        "en": "Chess and Russian checkers against players of the server or the computer.",
+        "uk": "Партії з гравцями сервера та з комп'ютером: шахи й російські шашки.",
+        "be": "Партыі з гульцамі сервера і з камп'ютарам: шахматы і рускія шашкі."
+    },
+    "version": "1.0.0",
+    "default_locale": "en",
+    "icon": "icon.svg",
+    "permissions": [
+        "notify",
+        "net",
+        "storage",
+        "players"
+    ],
+    "entry": {
+        "html": "index.html",
+        "sv": "sv.lua"
+    },
+    "order": 13,
+    "server_optional": true
+}

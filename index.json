@@ -1,0 +1,129 @@
+{
+ "format": 1,
+ "name": "Alium",
+ "apps": [
+  {
+   "id": "notes",
+   "name": {
+    "ru": "Блокнот",
+    "en": "Notepad",
+    "uk": "Блокнот",
+    "be": "Нататнік"
+   },
+   "version": "1.0.1",
+   "description": {
+    "ru": "Пример приложения: простой блокнот, текст сохраняется на твоём компьютере.",
+    "en": "An example app: a simple notepad, the text is kept on your computer.",
+    "uk": "Приклад застосунку: простий блокнот, текст зберігається на твоєму комп'ютері.",
+    "be": "Прыклад праграмы: просты нататнік, тэкст захоўваецца на тваім камп'ютары."
+   },
+   "icon": {
+    "glyph": "Б",
+    "color": [
+     255,
+     200,
+     80
+    ]
+   },
+   "permissions": [
+    "storage"
+   ],
+   "server": false,
+   "size": 2393,
+   "files": {
+    "app.js": {
+     "size": 668,
+     "sha256": "ac0cd71b41be2eef422d2a26dc03e780656d74935eff52cdabf4d384202baf7c"
+    },
+    "app.json": {
+     "size": 1033,
+     "sha256": "d43adcac9ec96136a449d611430a588afa9a216401361d5d1cbdbe2121c8c466"
+    },
+    "index.html": {
+     "size": 416,
+     "sha256": "87fb417ebd792b013cb7843dfe72597540d74dd83c5b5f29de8dc4734da65061"
+    },
+    "locales/be.json": {
+     "size": 71,
+     "sha256": "618541da519f3fe4be6f834df7d1daa0e6e89fab01bfded983a83c66e9c7316e"
+    },
+    "locales/en.json": {
+     "size": 55,
+     "sha256": "50c3c3801b5046b617c85b0211e2bb074d4ffc473c260054303bd1ae8fbb8c38"
+    },
+    "locales/ru.json": {
+     "size": 77,
+     "sha256": "6348fa34ded642266a89c4c1174166c92497d4d3442263e87feeb17caab49eea"
+    },
+    "locales/uk.json": {
+     "size": 73,
+     "sha256": "1cd90a6aba4a1fb66ac92842925bd7d8306fd93f2901d1a423655ac9e829d294"
+    }
+   }
+  },
+  {
+   "id": "server_counter",
+   "name": {
+    "ru": "Общий счётчик",
+    "en": "Shared counter",
+    "uk": "Спільний лічильник",
+    "be": "Агульны лічыльнік"
+   },
+   "version": "1.0.0",
+   "description": {
+    "ru": "Пример серверного приложения: один счётчик на весь сервер, жмут все игроки.",
+    "en": "A server app example: one counter for the whole server, every player clicks it.",
+    "uk": "Приклад серверного застосунку: один лічильник на весь сервер, тиснуть усі гравці.",
+    "be": "Прыклад сервернай праграмы: адзін лічыльнік на ўвесь сервер, ціснуць усе гульцы."
+   },
+   "icon": {
+    "glyph": "+",
+    "color": [
+     90,
+     200,
+     120
+    ]
+   },
+   "permissions": [
+    "net",
+    "notify"
+   ],
+   "server": true,
+   "size": 3166,
+   "files": {
+    "app.js": {
+     "size": 469,
+     "sha256": "dbe241d857ce730dd4b553b3d84ca15e03b716795a7f8f929a93657f520ffd2b"
+    },
+    "app.json": {
+     "size": 1166,
+     "sha256": "67912fcbbed36d074efa619a0fb6566d557dd06af559e1fbe2c7bb0242fe91e2"
+    },
+    "index.html": {
+     "size": 465,
+     "sha256": "b0dadbd16edc0a85d57c1283adc3b6bb624518824cd35760b1ff40041e00f343"
+    },
+    "sv.lua": {
+     "size": 652,
+     "sha256": "3f61dc0952043825dbd1efbcc9cd39168971d9608b7984782aa7e8de1d98a03b"
+    },
+    "locales/be.json": {
+     "size": 109,
+     "sha256": "e1de9e356ebc5762bea1af7f1c232ce5f334197dbc34b2d41d1aa768f5fadc6c"
+    },
+    "locales/en.json": {
+     "size": 83,
+     "sha256": "b4fd648c10315d6f6ba608e415387847b090b407d501dae5c38a0e6239d9ec00"
+    },
+    "locales/ru.json": {
+     "size": 107,
+     "sha256": "bb7a2ec846fb927fb46351153479a05fff192763ea1d1c40a22fe0cfadee36e2"
+    },
+    "locales/uk.json": {
+     "size": 115,
+     "sha256": "0dd25272b923abf81b4a784b4ddc8aa7f2d4fdf654ce572f4ce4f72144864a9a"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+    "id": "notes",
+    "name": {
+        "ru": "Блокнот",
+        "en": "Notepad",
+        "uk": "Блокнот",
+        "be": "Нататнік"
+    },
+    "description": {
+        "ru": "Пример приложения: простой блокнот, текст сохраняется на твоём компьютере.",
+        "en": "An example app: a simple notepad, the text is kept on your computer.",
+        "uk": "Приклад застосунку: простий блокнот, текст зберігається на твоєму комп'ютері.",
+        "be": "Прыклад праграмы: просты нататнік, тэкст захоўваецца на тваім камп'ютары."
+    },
+    "version": "1.0.1",
+    "default_locale": "en",
+    "icon": {
+        "glyph": "Б",
+        "color": [
+            255,
+            200,
+            80
+        ]
+    },
+    "permissions": [
+        "storage"
+    ],
+    "entry": {
+        "html": "index.html"
+    },
+    "order": 50
+}

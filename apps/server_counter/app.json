@@ -1,0 +1,34 @@
+{
+    "id": "server_counter",
+    "name": {
+        "ru": "Общий счётчик",
+        "en": "Shared counter",
+        "uk": "Спільний лічильник",
+        "be": "Агульны лічыльнік"
+    },
+    "description": {
+        "ru": "Пример серверного приложения: один счётчик на весь сервер, жмут все игроки.",
+        "en": "A server app example: one counter for the whole server, every player clicks it.",
+        "uk": "Приклад серверного застосунку: один лічильник на весь сервер, тиснуть усі гравці.",
+        "be": "Прыклад сервернай праграмы: адзін лічыльнік на ўвесь сервер, ціснуць усе гульцы."
+    },
+    "version": "1.0.0",
+    "default_locale": "en",
+    "icon": {
+        "glyph": "+",
+        "color": [
+            90,
+            200,
+            120
+        ]
+    },
+    "permissions": [
+        "net",
+        "notify"
+    ],
+    "entry": {
+        "html": "index.html",
+        "sv": "sv.lua"
+    },
+    "order": 60
+}

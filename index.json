@@ -273,6 +273,70 @@
    }
   },
   {
+   "id": "drones",
+   "name": {
+    "ru": "Дроны",
+    "en": "Drones",
+    "uk": "Дрони",
+    "be": "Дроны"
+   },
+   "version": "1.0.0",
+   "description": {
+    "ru": "Для админов: два дрона на плечах печатают предметы, оружие, NPC и технику.",
+    "en": "For admins: two drones on your shoulders print props, weapons, NPCs and vehicles.",
+    "uk": "Для адмінів: два дрони на плечах друкують предмети, зброю, NPC і техніку.",
+    "be": "Для адмінаў: два дроны на плячах друкуюць прадметы, зброю, NPC і тэхніку."
+   },
+   "icon": {
+    "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmZiMzQ3Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZDk1ODFjIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9InVybCgjZykiLz48cGF0aCBkPSJNMTcgMTlsMTIgOG0xOC04bC0xMiA4IiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTggMTZoMThNMzggMTZoMTgiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cmVjdCB4PSIyMSIgeT0iMjIiIHdpZHRoPSIyMiIgaGVpZ2h0PSIxMyIgcng9IjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjI5IiByPSI0IiBmaWxsPSIjZDk1ODFjIi8+PHBhdGggZD0iTTMyIDM2TDIwIDUwaDI0eiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjQ1Ii8+PHBhdGggZD0iTTE3IDUxaDMwIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9zdmc+Cg=="
+   },
+   "permissions": [
+    "spawn",
+    "storage"
+   ],
+   "server": false,
+   "size": 16337,
+   "files": {
+    "app.js": {
+     "size": 7614,
+     "sha256": "9c39b576af65e7bab56a0719c7c58492a34afa92f41b514891b5a57b12713803"
+    },
+    "app.json": {
+     "size": 877,
+     "sha256": "d49e7a6ef03f893177e07ad8f6e260a65c9079278a1cae23a22d220d27ff3949"
+    },
+    "icon.svg": {
+     "size": 688,
+     "sha256": "cc76deb4fd941080a5701a28d2b53d3c72a0f7335bc5d35655f7e77642bac5a5"
+    },
+    "index.html": {
+     "size": 592,
+     "sha256": "3ec1887c535c9d79a62bfce912257ceb0f3b4a3b81b1b7504f151c5dee789e1a"
+    },
+    "style.css": {
+     "size": 3319,
+     "sha256": "4a9019dc4f3d9306d747117ece2cdf93cfc4bb58aaafb6b3d28aad9e4ad0f276"
+    },
+    "locales/be.json": {
+     "size": 891,
+     "sha256": "1a4d25fcd6d30075c139caac9638652bfc3262f9ea13c43cbb8603d260e6f767"
+    },
+    "locales/en.json": {
+     "size": 594,
+     "sha256": "770de6aac07280a5bf0a9d5c55fa730f33b636957e027816ef6f6f0436235410"
+    },
+    "locales/ru.json": {
+     "size": 873,
+     "sha256": "5bfda5d54226e061f5151df91b00ecf2fc9288d2796decc7b67e009b393ac4a1"
+    },
+    "locales/uk.json": {
+     "size": 889,
+     "sha256": "ecfcf0e363398a1701c4fc53ee2ee5b3bcf12e4d7466753c606477f34dd32a30"
+    }
+   },
+   "needs": "admin"
+  },
+  {
    "id": "g2048",
    "name": {
     "ru": "2048",

@@ -1,0 +1,20 @@
+body { display: flex; flex-direction: column; gap: 10px; padding: 12px; }
+header { flex: none; display: flex; gap: 12px; } nav { display: flex; gap: 6px; } nav button { font-size: 16px; padding: 8px 15px; } button.on, button.on.hover { background: var(--accent); }
+#find { flex: 1; min-width: 0; font-size: 17px; padding: 6px 14px; }
+main { flex: 1; min-height: 0; display: flex; gap: 10px; }
+#side { flex: none; width: 212px; display: flex; flex-direction: column; gap: 4px; }
+#side button { flex: none; display: block; width: 100%; text-align: left; font-size: 15px; padding: 8px 12px; background: var(--panel); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } #side button.hover { background: var(--hover); } #side button.on { background: var(--accent); }
+#right { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+#head { flex: none; font-size: 14px; color: var(--dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-height: 19px; }
+#grid { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); grid-auto-rows: 132px; gap: 8px; align-content: start; }
+.it { position: relative; display: flex; flex-direction: column; padding: 6px; border-radius: 14px; background: var(--panel); overflow: hidden; border: 2px solid transparent; }
+.it.hover { background: var(--panel2); border-color: var(--accent); }
+.it .im { width: 100%; flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; font-size: 30px; font-weight: 700; color: var(--dim); }
+.it img { width: 86px; height: 86px; object-fit: contain; border-radius: 8px; animation: in .25s; } @keyframes in { from { opacity: 0; } }
+.it span { display: block; width: 100%; flex: none; font-size: 12px; line-height: 16px; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.it.go::after { content: ''; position: absolute; left: 0; right: 0; top: 0; bottom: 0; background: linear-gradient(0deg, var(--accent), transparent 60%); animation: go .6s ease-out forwards; } @keyframes go { from { transform: translateY(100%); opacity: .9; } to { transform: translateY(-60%); opacity: 0; } }
+.none { grid-column: 1 / -1; padding: 40px 20px; text-align: center; color: var(--dim); font-size: 17px; }
+footer { flex: none; display: flex; align-items: center; gap: 12px; background: var(--panel); border-radius: 16px; padding: 8px 10px 8px 16px; } footer button { font-size: 15px; } footer button:disabled { opacity: .4; } #clear.sure { background: var(--danger); }
+#drones { display: flex; gap: 6px; } #drones i { width: 12px; height: 12px; border-radius: 50%; background: var(--hover); } #drones.busy i { background: var(--accent); animation: blink .8s infinite alternate; } #drones i + i { animation-delay: .4s !important; } @keyframes blink { to { opacity: .35; } }
+#work { flex: 1; min-width: 0; } #what { display: block; font-size: 15px; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } #what.bad { color: var(--danger); }
+#bar { height: 5px; margin-top: 5px; border-radius: 3px; background: var(--panel2); overflow: hidden; } #bar i { display: block; height: 100%; width: 100%; border-radius: 3px; background: var(--accent); transform-origin: 0 50%; transform: scaleX(0); }

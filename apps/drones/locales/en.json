@@ -1,0 +1,21 @@
+{
+ "find": "Search",
+ "undo": "Undo last",
+ "clear": "Remove all",
+ "sure": "Remove for sure?",
+ "prop": "Props",
+ "weapon": "Weapons",
+ "entity": "Entities",
+ "npc": "NPCs",
+ "vehicle": "Vehicles",
+ "recent": "Recent",
+ "no_recent": "What you have printed will show up here",
+ "nothing": "Nothing found",
+ "pick_folder": "Pick a folder on the left or search by name",
+ "found": "Found: {1}",
+ "reading": "Reading the list of models: {1}",
+ "printing": "Printing: {1}",
+ "queue": "queued: {1}",
+ "made": "Printed: {1}",
+ "hint": "Tap a thing, the drones print it on the floor in front of you"
+}

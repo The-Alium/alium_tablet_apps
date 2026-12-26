@@ -1,0 +1,17 @@
+{
+    "id": "drones",
+    "name": { "ru": "Дроны", "en": "Drones", "uk": "Дрони", "be": "Дроны" },
+    "description": {
+        "ru": "Для админов: два дрона на плечах печатают предметы, оружие, NPC и технику.",
+        "en": "For admins: two drones on your shoulders print props, weapons, NPCs and vehicles.",
+        "uk": "Для адмінів: два дрони на плечах друкують предмети, зброю, NPC і техніку.",
+        "be": "Для адмінаў: два дроны на плячах друкуюць прадметы, зброю, NPC і тэхніку."
+    },
+    "version": "1.0.0",
+    "default_locale": "en",
+    "icon": "icon.svg",
+    "permissions": [ "spawn", "storage" ],
+    "entry": { "html": "index.html" },
+    "needs": "admin",
+    "order": 8
+}

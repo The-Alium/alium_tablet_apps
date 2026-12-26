@@ -1,9 +1,9 @@
-// Catalog of the drones: a tap orders one thing, the server prints it on the ground where the player looks.
+// Catalog of the drones: a tap picks a thing, then the player walks with its preview and says where to print it.
 const $ = id => document.getElementById(id), KINDS = ['prop', 'weapon', 'entity', 'npc', 'vehicle'];
 const list = v => Array.isArray(v) ? v : [];
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 const base = p => p.split('/').pop().replace(/\.mdl$/, '');
-let kind = 'prop', lists = {}, cat = {}, path = 'models', recent = [], names = {}, view = 0, state = { list: [], made: 0 }, sure = 0, bad = 0;
+let kind = 'prop', lists = {}, cat = {}, path = 'models', recent = [], names = {}, view = 0, state = { list: [], made: 0 }, sure = 0, bad = 0, place = false;
 
 const say = (text, wrong) => { $('what').textContent = text; $('what').className = wrong ? 'bad' : ''; };
 const fail = e => { bad = Date.now() + 4000; say(e && e.message || String(e), true); };
@@ -26,7 +26,7 @@ const eye = new IntersectionObserver(all => { for (const e of all) if (e.isInter
 const order = c => {
     c.classList.remove('go'); void c.offsetWidth; c.classList.add('go');
     names[c.item] = c.title_; bad = 0;
-    tablet.call('drones.print', c.kind, c.item).then(() => {
+    (place ? tablet.call('drones.place', c.kind, c.item, c.title_) : tablet.call('drones.print', c.kind, c.item)).then(() => {
         recent = [{ kind: c.kind, id: c.item, name: c.title_ }, ...recent.filter(r => r.id !== c.item || r.kind !== c.kind)].slice(0, 40);
         tablet.call('storage.write', 'recent', JSON.stringify(recent)).catch(() => {});
     }).catch(fail);
@@ -107,4 +107,4 @@ $('undo').addEventListener('click', () => tablet.call('drones.undo').catch(fail)
 $('clear').addEventListener('click', () => { if (!sure) { sure = setTimeout(() => { sure = 0; work(); }, 3000); return work(); } clearTimeout(sure); sure = 0; work(); tablet.call('drones.clear').catch(fail); });
 tablet.on('drones', got); setInterval(work, 1000); tablet.translate(); work();
 tablet.call('storage.read', 'recent').then(t => { recent = list(JSON.parse(t || '[]')); }).catch(() => {}).then(draw);
-tablet.call('drones.state').catch(fail);
+tablet.call('drones.state').then(s => { place = !!(s && s.place); }).catch(fail); // an older tablet prints at once

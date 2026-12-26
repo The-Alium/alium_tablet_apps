@@ -280,7 +280,7 @@
     "uk": "Дрони",
     "be": "Дроны"
    },
-   "version": "1.0.0",
+   "version": "1.1.0",
    "description": {
     "ru": "Для админов: два дрона на плечах печатают предметы, оружие, NPC и технику.",
     "en": "For admins: two drones on your shoulders print props, weapons, NPCs and vehicles.",
@@ -295,15 +295,15 @@
     "storage"
    ],
    "server": false,
-   "size": 16337,
+   "size": 16442,
    "files": {
     "app.js": {
-     "size": 7614,
-     "sha256": "9c39b576af65e7bab56a0719c7c58492a34afa92f41b514891b5a57b12713803"
+     "size": 7775,
+     "sha256": "ea71c2a83fb2f1c34f986d99fbc3a4f8e72f0609729993190e6f01694286f911"
     },
     "app.json": {
      "size": 877,
-     "sha256": "d49e7a6ef03f893177e07ad8f6e260a65c9079278a1cae23a22d220d27ff3949"
+     "sha256": "4ce614d249355f03a0373a4f3d1c4fc88765015ed280d0e6c82895cf4c19a3da"
     },
     "icon.svg": {
      "size": 688,
@@ -318,20 +318,20 @@
      "sha256": "4a9019dc4f3d9306d747117ece2cdf93cfc4bb58aaafb6b3d28aad9e4ad0f276"
     },
     "locales/be.json": {
-     "size": 891,
-     "sha256": "1a4d25fcd6d30075c139caac9638652bfc3262f9ea13c43cbb8603d260e6f767"
+     "size": 876,
+     "sha256": "462d9f61a55116ec12052ab009a8f650a31a05804f068b89957b08a4bc18f034"
     },
     "locales/en.json": {
-     "size": 594,
-     "sha256": "770de6aac07280a5bf0a9d5c55fa730f33b636957e027816ef6f6f0436235410"
+     "size": 575,
+     "sha256": "68abd18b224dc723efcea32f2e369a8d72c279dab751169a9122e5e6d5590592"
     },
     "locales/ru.json": {
-     "size": 873,
-     "sha256": "5bfda5d54226e061f5151df91b00ecf2fc9288d2796decc7b67e009b393ac4a1"
+     "size": 866,
+     "sha256": "0eba159137f72149f27fc4a09b4d2249ef7a232f3a2757dd5a0bac7598b93c96"
     },
     "locales/uk.json": {
-     "size": 889,
-     "sha256": "ecfcf0e363398a1701c4fc53ee2ee5b3bcf12e4d7466753c606477f34dd32a30"
+     "size": 874,
+     "sha256": "e9ec7da0f6fc53bca6341fbe7d5d608a8adce63dd2c430227b884cb0eef25b66"
     }
    },
    "needs": "admin"

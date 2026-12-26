@@ -17,5 +17,5 @@
  "printing": "Printing: {1}",
  "queue": "queued: {1}",
  "made": "Printed: {1}",
- "hint": "Tap a thing, the drones print it on the floor in front of you"
+ "hint": "Tap a thing to choose a place and print it"
 }
